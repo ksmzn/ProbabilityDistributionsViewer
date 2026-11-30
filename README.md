@@ -3,6 +3,8 @@ Probability Distributions Viewer
 
 ![demo](https://github.com/ksmzn/ProbabilityDistributionsViewer/blob/master/doc/demo.png)
 
+> **Note (2026-11-30)**: This Shiny app has been rebuilt as a static site. The live site at https://statdist.ksmzn.com is now served from the new repository [ksmzn/statdist](https://github.com/ksmzn/statdist). This repository is kept for reference.
+
 [https://statdist.ksmzn.com](https://statdist.ksmzn.com)
 
 This web app enables visual inspection of various probability distributions commonly used in statistics.
